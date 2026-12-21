@@ -1,0 +1,6 @@
+KIMIKA · BATXILERGOKO 2. MAILA
+
+Atera ZIPeko fitxategi guztiak karpeta berri batera eta ireki index.html.
+Jarduerak eta EHUko ariketak gai bakoitzaren barruan daude. Gai mistoen estekek ariketa osoa irekitzen dute.
+Erredoxean, ireki Elektroiak eta gatz-zubia; erabili Ikusi gatz-zubiko ioiak edo Erabili pila · urrats bat botoiak.
+Internet konexioa EHUko kanpoko PDFak irekitzeko bakarrik behar da.
